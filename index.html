@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Ravi | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        }
+        .highlight { color: #58a6ff; }
+        .card { border: 1px solid #30363d; background-color: #161b22; }
+    </style>
+</head>
+<body class="antialiased max-w-4xl mx-auto px-6 py-12 selection:bg-blue-500 selection:text-white">
+
+    <header class="mb-12 border-b border-[#30363d] pb-6">
+        <h1 class="text-4xl font-bold mb-2">Aditya Ravi</h1>
+        <p class="text-lg text-gray-400 mb-4">University of California, Berkeley | Applied Math & Data Science</p>
+        <div class="flex gap-4 text-sm">
+            <a href="mailto:adityaravi@berkeley.edu" class="highlight hover:underline">adityaravi@berkeley.edu</a>
+            <a href="https://github.com/AdityaRavi" target="_blank" class="highlight hover:underline">GitHub</a>
+        </div>
+    </header>
+
+    <section class="mb-12">
+        <h2 class="text-2xl font-bold mb-6 border-b border-[#30363d] pb-2">Experience</h2>
+        
+        <div class="mb-6 card p-6 rounded-lg">
+            <div class="flex justify-between items-baseline mb-2">
+                <h3 class="text-xl font-semibold highlight">Quantitative Research Assistant</h3>
+                <span class="text-sm text-gray-400">Jan 2026 – Present</span>
+            </div>
+            <p class="text-sm text-gray-400 mb-3">University of California, Berkeley</p>
+            <ul class="list-disc list-inside space-y-2 text-sm">
+                <li>Sourced daily World Interest Rate Probability (WIRP) data via Bloomberg Terminal, extracting implied probabilities from Fed Funds Futures and OIS curves.</li>
+                <li>Applied probability shifts and filters to eliminate multi-step rate noise, isolating binary marginal rate moves.</li>
+                <li>Engineered a variance-based uncertainty metric to quantify "excess movement" for systematic market underreaction testing.</li>
+            </ul>
+        </div>
+
+        <div class="mb-6 card p-6 rounded-lg">
+            <div class="flex justify-between items-baseline mb-2">
+                <h3 class="text-xl font-semibold highlight">AI Engineering Intern</h3>
+                <span class="text-sm text-gray-400">May 2025 – Aug 2025</span>
+            </div>
+            <p class="text-sm text-gray-400 mb-3">Moderro Technologies</p>
+            <ul class="list-disc list-inside space-y-2 text-sm">
+                <li>Engineered a semantic retrieval pipeline vectorizing unstructured data via LlamaIndex into AWS OpenSearch for RAG voice agents.</li>
+                <li>Architected integration of 10+ function-calling tools via OpenAI API for agentic voice commands.</li>
+                <li>Identified and patched 50+ critical bugs during QA, optimizing tool-calling logic.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-2xl font-bold mb-6 border-b border-[#30363d] pb-2">Projects</h2>
+        
+        <div class="mb-6 card p-6 rounded-lg">
+            <h3 class="text-xl font-semibold highlight mb-3">IVXGBoost</h3>
+            <ul class="list-disc list-inside space-y-2 text-sm">
+                <li>Engineered a binary classifier for 3-day IV spikes (≥15%), deriving features from volatility surfaces, convexity, and Greeks.</li>
+                <li>Enforced monotonic constraints to map financial heuristics and applied max_delta_step for rare-event calibration.</li>
+                <li>Evaluated out-of-sample (ROC-AUC 0.7024), benchmarking probabilities against a straddle strategy (70% win rate, 0.71 Sharpe).</li>
+            </ul>
+        </div>
+
+        <div class="mb-6 card p-6 rounded-lg">
+            <h3 class="text-xl font-semibold highlight mb-3">iDensity</h3>
+            <ul class="list-disc list-inside space-y-2 text-sm">
+                <li>Applied data-driven microstructure filters to isolate liquid OTM quotes, extracting risk-neutral densities for SPX options via SVI surface fitting.</li>
+                <li>Applied Breeden-Litzenberger to compute bracket probabilities, benchmarking against Kalshi prediction markets with 98.3% accuracy.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="mb-12 border-t border-[#30363d] pt-6">
+        <h2 class="text-2xl font-bold mb-4">Technical Proficiencies</h2>
+        <p class="text-sm leading-relaxed">
+            <span class="highlight font-semibold">Languages & Tools:</span> Python (NumPy, Pandas, Matplotlib, Sci-kit Learn, XGBoost, Seaborn), SQL, Bloomberg Terminal<br><br>
+            <span class="highlight font-semibold">Mathematics:</span> Calculus, Linear Algebra, Probability, Optimization, Analysis, Set Theory
+        </p>
+    </section>
+
+</body>
+</html>
